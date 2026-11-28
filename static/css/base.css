@@ -273,85 +273,6 @@ footer {
     text-align:left;
 }
 
-/* =========================================
-   ГЛОБАЛЬНАЯ АДАПТИВНОСТЬ
-   ========================================= */
-@media (max-width: 992px) {
-    /* Отключаем фиксированную ширину контейнера, если она мешает */
-    .container {
-        padding: 0 16px;
-    }
-
-    /* Шапка */
-    header .header-inner {
-        padding: 10px 16px;
-        gap: 10px;
-    }
-
-    /* Скрываем стандартное меню на мобильных */
-    header nav {
-        display: none; 
-    }
-
-    /* Кнопки в шапке делаем меньше */
-    .header-actions .btn {
-        padding: 8px 16px;
-        font-size: 13px;
-    }
-}
-
-@media (max-width: 768px) {
-    /* Заголовки */
-    h1, .page-title {
-        font-size: 32px !important;
-        line-height: 1.2;
-    }
-    h2 {
-        font-size: 26px;
-    }
-    h3 {
-        font-size: 20px;
-    }
-
-    /* Логотип в шапке */
-    .logo-img {
-        width: 44px;
-        height: 44px;
-        padding: 4px;
-    }
-    .logo-text {
-        font-size: 13px;
-    }
-    .logo-text span {
-        font-size: 9px;
-    }
-
-    /* Кнопки на весь экран, чтобы было удобно нажимать пальцем */
-    .hero-buttons {
-        flex-direction: column;
-        width: 100%;
-    }
-    .hero-buttons .btn {
-        width: 100%;
-    }
-
-    /* Подвал */
-    .footer-grid,
-    footer > div > div[style*="display: grid"] {
-        grid-template-columns: 1fr !important; /* Принудительно в одну колонку */
-        gap: 30px !important;
-    }
-    
-    .footer-logo-wrap img {
-        width: 120px !important;
-        margin-top: 0 !important;
-    }
-
-    .footer-bottom {
-        font-size: 12px;
-    }
-}
-
 /* Кнопка-бургер (по умолчанию скрыта на ПК) */
 .mobile-menu-btn {
     display: none;
@@ -365,30 +286,24 @@ footer {
     transition: var(--transition);
 }
 
-/* По умолчанию (на широких экранах) бургер строго скрыт */
-.mobile-menu-btn {
-    display: none !important;
-    background: transparent;
-    border: none;
-    font-size: 24px;
-    color: var(--text-dark);
-    cursor: pointer;
-    padding: 10px;
-    z-index: 1001;
-}
-
-/* Показываем бургер ТОЛЬКО на экранах меньше 992px */
+/* =========================================
+   ГЛОБАЛЬНАЯ АДАПТИВНОСТЬ
+   ========================================= */
 @media (max-width: 992px) {
-    .mobile-menu-btn {
-        display: block !important;
-    }
+    .container { padding: 0 16px; }
 
-    /* Оформляем выезжающее меню */
+    /* Шапка */
+    .header-inner { padding: 10px 16px; gap: 10px; }
+    
+    /* Показываем бургер */
+    .mobile-menu-btn { display: block !important; }
+
+    /* Выезжающее меню */
     header nav {
         display: block !important;
         position: fixed !important;
         top: 0;
-        right: -100%; 
+        right: -100%;
         width: 280px;
         height: 100vh;
         background: #ffffff;
@@ -398,29 +313,44 @@ footer {
         z-index: 1000;
     }
 
-    header nav.is-open {
-        right: 0 !important;
-    }
+    header nav.is-open { right: 0 !important; }
 
-    header nav ul {
-        flex-direction: column;
-        gap: 15px;
-        align-items: flex-start;
-    }
+    header nav ul { flex-direction: column; gap: 15px; align-items: flex-start; }
+    header nav ul li { width: 100%; }
+    header nav ul li a { display: block; font-size: 18px; padding: 12px 0; border-bottom: 1px solid #eee; color: var(--text-dark); }
+    header nav ul li a::after { display: none; }
 
-    header nav ul li {
-        width: 100%;
-    }
+    /* Кнопки в шапке */
+    .header-actions { gap: 8px; flex-shrink: 0; }
+    .header-actions .btn { padding: 8px 16px !important; font-size: 13px; white-space: nowrap; }
 
-    header nav ul li a {
-        display: block;
-        font-size: 18px;
-        padding: 12px 0;
-        border-bottom: 1px solid #eee;
-        color: var(--text-dark);
+    /* Заголовки */
+    h1, .page-title { font-size: 36px !important; line-height: 1.2; }
+    h2 { font-size: 28px; }
+    h3 { font-size: 22px; }
+}
+
+@media (max-width: 768px) {
+    /* Скрываем кнопку "Найти магазин" на телефонах */
+    .hidden-mobile { display: none !important; }
+    .header-actions .btn-primary { padding: 10px 18px !important; font-size: 13px; }
+
+    .logo-img { width: 44px; height: 44px; padding: 4px; }
+    .logo-text { font-size: 13px; }
+    .logo-text span { font-size: 9px; }
+
+    h1, .page-title { font-size: 28px !important; }
+    h2 { font-size: 24px; }
+
+    /* Кнопки на главной */
+    .hero-buttons { flex-direction: column; width: 100%; }
+    .hero-buttons .btn { width: 100%; }
+
+    /* Подвал */
+    .footer-grid, footer > div > div[style*="display: grid"] { 
+        grid-template-columns: 1fr !important; 
+        gap: 30px !important; 
     }
-    
-    header nav ul li a::after {
-        display: none;
-    }
+    .footer-logo-wrap img { width: 120px !important; margin-top: 0 !important; }
+    .footer-bottom { font-size: 12px; }
 }
