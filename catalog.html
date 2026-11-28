@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог продукции — Копейский молочный завод</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Nunito:wght@700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="icon" href="../static/img/icon.jpg" sizes="32x32">
+
+    <link rel="stylesheet" href="../static/css/base.css">
+    <link rel="stylesheet" href="../static/css/catalog.css">
+    
+</head>
+<body>
+
+    <header>
+        <div class="container header-inner">
+            <a href="index.html" class="logo-container">
+                <img src="../static/img/logo.png" alt="Логотип КМЗ" class="logo-img">
+                <div class="logo-text">
+                    Копейский<br>молочный завод
+                    <span>Основан в 1958 году</span>
+                </div>
+            </a>
+            
+            <nav>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="catalog.html" class="active">Продукция</a></li>
+                    <li><a href="where-to-buy.html">Где купить</a></li>
+                    <li><a href="about.html">О заводе</a></li>
+                    <li><a href="technology.html">Технологии</a></li>
+                    <li><a href="awards.html">Награды</a></li>
+                    <li><a href="b2b.html">Партнерам</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="where-to-buy.html" class="btn btn-outline"><i class="fa-solid fa-location-dot" style="margin-right: 6px;"></i>Найти магазин</a>
+                <a href="b2b.html" class="btn btn-primary">Оставить заявку</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="catalog-header-section">
+            <div class="container">
+                <h1 class="page-title" style="text-align: center;">Каталог продукции</h1>
+                <p class="page-subtitle">Натуральные молочные продукты с ферм Челябинской области. Свежий розлив каждое утро.</p>
+                
+                <div class="filters-wrapper">
+                    <div class="filter-group">
+                        <button class="filter-btn active" data-category="all">Все</button>
+                        <button class="filter-btn" data-category="milk">Молоко и сливки</button>
+                        <button class="filter-btn" data-category="fermented">Кисломолочные</button>
+                        <button class="filter-btn" data-category="cottage">Творог и сметана</button>
+                        <button class="filter-btn" data-category="butter">Масло</button>
+                    </div>
+                    <div class="filter-dropdowns">
+                        <select class="filter-select" id="fatFilter">
+                            <option value="any">Жирность: любая</option>
+                            <option value="1-2.5">1% - 2,5%</option>
+                            <option value="3-5">3% - 5%</option>
+                            <option value="10+">10% и выше</option>
+                        </select>
+                        <select class="filter-select" id="packageFilter">
+                            <option value="any">Упаковка: любая</option>
+                            <option value="pup">Пюр-пак</option>
+                            <option value="film">Пленка</option>
+                            <option value="cup">Стакан / Фольга</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="catalog-section">
+            <div class="container">
+
+                <!-- КАТЕГОРИЯ 1: МОЛОКО -->
+                <div class="category-block">
+                    <h2 class="category-title">Молоко и молочные продукты</h2>
+                    <div class="catalog-grid">
+                        
+                        <div class="catalog-card">
+                            <div class="catalog-tag hit">Хит</div>
+                            <div class="catalog-image">
+                                <img src="../static/img/products/milk/moloko25_big (2).jpg" alt="Молоко 2,5%">
+                            </div>
+                            <div class="catalog-info">
+                                <h3>Молоко 2,5%</h3>
+                                <div class="catalog-meta">Пюр-пак, 1 л</div>
+                                <div class="catalog-bottom">
+                                    <button class="btn btn-outline btn-sm open-modal">Подробнее</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="catalog-card">
+                            <div class="catalog-image">
+                                <img src="../static/img/products/milk/moloko.jpg" alt="Молоко 2,5%">
+                            </div>
+                            <div class="catalog-info">
+                                <h3>Молоко 2,5%</h3>
+                                <div class="catalog-meta">Пюр-пак, 0,5 л</div>
+                                <div class="catalog-bottom">
+                                    <button class="btn btn-outline btn-sm open-modal">Подробнее</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="catalog-card">
+                            <div class="catalog-tag hit">Хит</div>
+                            <div class="catalog-image">
+                                <img src="../static/img/products/milk/moloko32_big.jpg" alt="Молоко 3,2%">
+                            </div>
+                            <div class="catalog-info">
+                                <h3>Молоко 3,2%</h3>
+                                <div class="catalog-meta">Пюр-пак, 1 л</div>
+                                <div class="catalog-bottom">
+                                    <button class="btn btn-outline btn-sm open-modal">Подробнее</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="catalog-card">
+                            <div class="catalog-image">
+                                <img src="../static/img/products/milk/moloko_kr_25.jpg" alt="Молоко 2,5% с крышкой">
+                            </div>
+                            <div class="catalog-info">
+                                <h3>Молоко 2,5%</h3>
+                                <div class="catalog-meta">Пюр-пак с крышкой, 1 л</div>
+                                <div class="catalog-bottom">
+                                    <button class="btn btn-outline btn-sm open-modal">Подробнее</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="catalog-card">
+                            <div class="catalog-image">
+                                <img src="../static/img/products/milk/moloko_kr_32.jpg" alt="Молоко 3,2% с крышкой">
+                            </div>
+                            <div class="catalog-info">
+                                <h3>Молоко 3,2%</h3>
+                                <div class="catalog-meta">Пюр-пак с крышкой, 1 л</div>
+                                <div class="catalog-bottom">
+                                    <button class="btn btn-outline btn-sm open-modal">Подробнее</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="catalog-card">
+                            <div class="catalog-image">
+                                <img src="../static/img/products/milk/molokoko.jpg" alt="Молоко 2,5% пленка">
+                            </div>
+                            <div class="catalog-info">
+                                <h3>Молоко 2,5%</h3>
+                                <div class="catalog-meta">Пленка, 1 л</div>
+                                <div class="catalog-bottom">
+                                    <button class="btn btn-outline btn-sm open-modal">Подробнее</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="catalog-card">
+                            <div class="catalog-image">
+                                <img src="../static/img/products/milk/mol-5-25.jpg" alt="Молоко 2,5% пленка">
+                            </div>
+                            <div class="catalog-info">
+                                <h3>Молоко 2,5%</h3>
+                                <div class="catalog-meta">Пленка, 0,5 л</div>
+                                <div class="catalog-bottom">
+                                    <button class="btn btn-outline btn-sm open-modal">Подробнее</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="catalog-card">
+                            <div class="catalog-image">
+                                <img src="../static/img/products/milk/mol_1_32.jpg" alt="Молоко 3,2% пленка">
+                            </div>
+                            <div class="catalog-info">
+                                <h3>Молоко 3,2%</h3>
+                                <div class="catalog-meta">Пленка, 1 л</div>
+                                <div class="catalog-bottom">
+                                    <button class="btn btn-outline btn-sm open-modal">Подробнее</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="catalog-card">
+                            <div class="catalog-tag fresh">Топленое</div>
+                            <div class="catalog-image">
+                                <img src="../static/img/products/milk/toplenoe.jpg" alt="Молоко топленое">
+                            </div>
+                            <div class="catalog-info">
+                                <h3>Молоко топленое 4%</h3>
+                                <div class="catalog-meta">Пюр-пак, 0,5 л</div>
+                                <div class="catalog-bottom">
+                                    <button class="btn btn-outline btn-sm open-modal">Подробнее</button>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- КАТЕГОРИЯ 2: ДИЕТИЧЕСКИЕ -->
+                <div class="category-block">
+                    <h2 class="category-title">Диетические продукты</h2>
+                    <div class="catalog-grid">
+                        
+                        <div class="catalog-card">
+                            <div class="catalog-image">
+                                <img src="../static/img/products/fermented/kef-1-25.jpg" alt="Кефир 2,5%">
+                            </div>
+                            <div class="catalog-info">
+                                <h3>Кефир 2,5%</h3>
+                                <div class="catalog-meta">Пюр-пак, 1 кг</div>
+                                <div class="catalog-bottom">
+                                    <button class="btn btn-outline btn-sm open-modal">Подробнее</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="catalog-card">
+                            <div class="catalog-image">
+                                <img src="../static/img/products/fermented/kef_aaa-5000-25.jpg" alt="Кефир 2,5%">
+                            </div>
+                            <div class="catalog-info">
+                                <h3>Кефир 2,5%</h3>
+                                <div class="catalog-meta">Пюр-пак, 0,5 кг</div>
+                                <div class="catalog-bottom">
+                                    <button class="btn btn-outline btn-sm open-modal">Подробнее</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="catalog-card">
+                            <div class="catalog-image">
+                                <img src="../static/img/products/fermented/kefir_32_1000.jpg" alt="Кефир 3,2%">
+                            </div>
+                            <div class="catalog-info">
+                                <h3>Кефир 3,2%</h3>
+                                <div class="catalog-meta">Пюр-пак, 1 кг</div>
+                                <div class="catalog-bottom">
+                                    <button class="btn btn-outline btn-sm open-modal">Подробнее</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="catalog-card">
+                            <div class="catalog-image">
+                                <img src="../static/img/products/fermented/kef_1_25.jpg" alt="Кефир 2,5% пленка">
+                            </div>
+                            <div class="catalog-info">
+                                <h3>Кефир 2,5%</h3>
+                                <div class="catalog-meta">Пленка, 1 кг</div>
+                                <div class="catalog-bottom">
+                                    <button class="btn btn-outline btn-sm open-modal">Подробнее</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="catalog-card">
+                            <div class="catalog-image">
+                                <img src="../static/img/products/fermented/kef_500_25.jpg" alt="Кефир 2,5% пленка">
+                            </div>
+                            <div class="catalog-info">
+                                <h3>Кефир 2,5%</h3>
+                                <div class="catalog-meta">Пленка, 0,5 кг</div>
+                                <div class="catalog-bottom">
+                                    <button class="btn btn-outline btn-sm open-modal">Подробнее</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="catalog-card">
+                            <div class="catalog-image">
+                                <img src="../static/img/products/fermented/kefir_pak_32.jpg" alt="Кефир 3,2% пленка">
+                            </div>
+                            <div class="catalog-info">
+                                <h3>Кефир 3,2%</h3>
+                                <div class="catalog-meta">Пленка, 1 кг</div>
+                                <div class="catalog-bottom">
+                                    <button class="btn btn-outline btn-sm open-modal">Подробнее</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="catalog-card">
+                            <div class="catalog-image">
+                                <img src="../static/img/products/fermented/ryajenka.jpg" alt="Ряженка 2,5%">
+                            </div>
+                            <div class="catalog-info">
+                                <h3>Ряженка 2,5%</h3>
+                                <div class="catalog-meta">Пюр-пак, 0,5 кг</div>
+                                <div class="catalog-bottom">
+                                    <button class="btn btn-outline btn-sm open-modal">Подробнее</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="catalog-card">
+                            <div class="catalog-image">
+                                <img src="../static/img/products/fermented/iogurt.jpg" alt="Йогурт 2,5%">
+                            </div>
+                            <div class="catalog-info">
+                                <h3>Йогурт 2,5%</h3>
+                                <div class="catalog-meta">Пюр-пак, 0,5 кг</div>
+                                <div class="catalog-bottom">
+                                    <button class="btn btn-outline btn-sm open-modal">Подробнее</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="catalog-card">
+                            <div class="catalog-image">
+                                <img src="../static/img/products/fermented/bifilife.jpg" alt="Бифилайф 2,5%">
+                            </div>
+                            <div class="catalog-info">
+                                <h3>Бифилайф 2,5%</h3>
+                                <div class="catalog-meta">Пюр-пак, 0,5 кг</div>
+                                <div class="catalog-bottom">
+                                    <button class="btn btn-outline btn-sm open-modal">Подробнее</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="catalog-card">
+                            <div class="catalog-image">
+                                <img src="../static/img/products/fermented/varenec.jpg" alt="Варенец 2,5%">
+                            </div>
+                            <div class="catalog-info">
+                                <h3>Варенец 2,5%</h3>
+                                <div class="catalog-meta">Пюр-пак, 0,5 кг</div>
+                                <div class="catalog-bottom">
+                                    <button class="btn btn-outline btn-sm open-modal">Подробнее</button>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- КАТЕГОРИЯ 3: СМЕТАНА И СЛИВКИ -->
+                <div class="category-block">
+                    <h2 class="category-title">Сметана и сливки</h2>
+                    <div class="catalog-grid">
+                        
+                        <div class="catalog-card">
+                            <div class="catalog-image">
+                                <img src="../static/img/products/cream/slivi_2.jpg" alt="Сливки 10%">
+                            </div>
+                            <div class="catalog-info">
+                                <h3>Сливки 10%</h3>
+                                <div class="catalog-meta">Пюр-пак, 0,5 л</div>
+                                <div class="catalog-bottom">
+                                    <button class="btn btn-outline btn-sm open-modal">Подробнее</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="catalog-card">
+                            <div class="catalog-image">
+                                <img src="../static/img/products/cream/smetana15.jpg" alt="Сметана 15%">
+                            </div>
+                            <div class="catalog-info">
+                                <h3>Сметана 15%</h3>
+                                <div class="catalog-meta">Пюр-пак, 0,5 кг</div>
+                                <div class="catalog-bottom">
+                                    <button class="btn btn-outline btn-sm open-modal">Подробнее</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="catalog-card">
+                            <div class="catalog-image">
+                                <img src="../static/img/products/cream/smetana250.jpg" alt="Сметана 15% стакан">
+                            </div>
+                            <div class="catalog-info">
+                                <h3>Сметана 15%</h3>
+                                <div class="catalog-meta">Пласт. стакан, 0,25 кг</div>
+                                <div class="catalog-bottom">
+                                    <button class="btn btn-outline btn-sm open-modal">Подробнее</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="catalog-card">
+                            <div class="catalog-image">
+                                <img src="../static/img/products/cream/smet1.jpg" alt="Сметана 15% стакан">
+                            </div>
+                            <div class="catalog-info">
+                                <h3>Сметана 15%</h3>
+                                <div class="catalog-meta">Пласт. стакан, 0,5 кг</div>
+                                <div class="catalog-bottom">
+                                    <button class="btn btn-outline btn-sm open-modal">Подробнее</button>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- КАТЕГОРИЯ 4: ТВОРОГ -->
+                <div class="category-block">
+                    <h2 class="category-title">Творог и творожные изделия</h2>
+                    <div class="catalog-grid">
+                        
+                        <div class="catalog-card">
+                            <div class="catalog-tag hit">Хит</div>
+                            <div class="catalog-image">
+                                <img src="../static/img/products/cottage-cheese/tvorog5.jpg" alt="Творог 5%">
+                            </div>
+                            <div class="catalog-info">
+                                <h3>Творог 5%</h3>
+                                <div class="catalog-meta">Фольга, 250 гр</div>
+                                <div class="catalog-bottom">
+                                    <button class="btn btn-outline btn-sm open-modal">Подробнее</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="catalog-card">
+                            <div class="catalog-image">
+                                <img src="../static/img/products/cottage-cheese/sirok.jpg" alt="Сырок творожный">
+                            </div>
+                            <div class="catalog-info">
+                                <h3>Сырок творожный с сахаром и ванилином 4,5%</h3>
+                                <div class="catalog-meta">Фольга, 100 гр</div>
+                                <div class="catalog-bottom">
+                                    <button class="btn btn-outline btn-sm open-modal">Подробнее</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="catalog-card">
+                            <div class="catalog-image">
+                                <img src="../static/img/products/cottage-cheese/siv_1.jpg" alt="Сыворотка молочная">
+                            </div>
+                            <div class="catalog-info">
+                                <h3>Сыворотка молочная пастеризованная</h3>
+                                <div class="catalog-meta">Пленка, 1 л</div>
+                                <div class="catalog-bottom">
+                                    <button class="btn btn-outline btn-sm open-modal">Подробнее</button>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- КАТЕГОРИЯ 5: МАСЛО -->
+                <div class="category-block">
+                    <h2 class="category-title">Масло сливочное</h2>
+                    <div class="catalog-grid">
+                        
+                        <div class="catalog-card">
+                            <div class="catalog-tag fresh">ГОСТ</div>
+                            <div class="catalog-image">
+                                <img src="../static/img/products/butter/maslo72.jpg" alt="Масло сливочное">
+                            </div>
+                            <div class="catalog-info">
+                                <h3>Масло сливочное 72,5%</h3>
+                                <div class="catalog-meta">Фольга, 200 гр</div>
+                                <div class="catalog-bottom">
+                                    <button class="btn btn-outline btn-sm open-modal">Подробнее</button>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <div class="modal-overlay" id="productModal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeModal"><i class="fa-solid fa-xmark"></i></button>
+            
+            <div class="modal-grid">
+                <div class="modal-img-container">
+                    <img src="https://cdn-icons-png.flaticon.com/512/2414/2414867.png" alt="Фото продукта" id="modalImg">
+                    <div class="modal-badge">100% натурально</div>
+                </div>
+                
+                <div class="modal-info">
+                    <h2 id="modalTitle">Название продукта</h2>
+                    <p class="modal-desc" id="modalDesc">Краткое описание продукта, его польза и вкусовые качества.</p>
+                    
+                    <div class="modal-characteristics">
+                        <div class="char-item">
+                            <span class="char-label">Объем/Вес:</span>
+                            <span class="char-value" id="modalMeta">-</span>
+                        </div>
+                        <div class="char-item">
+                            <span class="char-label">Срок годности:</span>
+                            <span class="char-value">7 суток</span>
+                        </div>
+                        <div class="char-item">
+                            <span class="char-label">Температура хранения:</span>
+                            <span class="char-value">+2…+6 °C</span>
+                        </div>
+                        <div class="char-item">
+                            <span class="char-label">Состав:</span>
+                            <span class="char-value">Натуральное сырье</span>
+                        </div>
+                    </div>
+
+                    <div class="kbju-block">
+                        <h4>Пищевая ценность на 100 г</h4>
+                        <div class="kbju-bars">
+                            <div class="kbju-item">
+                                <span>Белки: 2.9 г</span>
+                                <div class="bar"><div class="fill" style="width: 40%; background: var(--brand-blue);"></div></div>
+                            </div>
+                            <div class="kbju-item">
+                                <span>Жиры: 3.2 г</span>
+                                <div class="bar"><div class="fill" style="width: 50%; background: var(--brand-green);"></div></div>
+                            </div>
+                            <div class="kbju-item">
+                                <span>Углеводы: 4.7 г</span>
+                                <div class="bar"><div class="fill" style="width: 60%; background: #FFD166;"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="modal-actions">
+                        <button class="btn btn-primary">Найти в магазинах города</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer style="background: var(--text-dark); color: #a0aab2; padding: 80px 0 30px; border-top: 5px solid var(--brand-blue); margin-top: 50px;">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: 2fr 1fr 1fr 1.5fr; gap: 40px; margin-bottom: 60px;">
+                <div>
+                    <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 20px; color: white;">
+                        <img src="../static/img/logo.png" style="width: 200px; border-radius: 8px; margin-top: -50px; padding: 4px;" alt="Логотип">
+                        <div class="logo-text" style="color: white;">
+                            Копейский<br>молочный завод
+                            <span style="color: var(--brand-green);">Основан в 1958 году</span>
+                        </div>
+                    </div>
+                    <p style="margin-bottom: 20px; font-size: 14px; line-height: 1.8;">Тепло родного края в каждом глотке. Натуральные молочные продукты из Челябинской области.</p>
+                </div>
+
+                <div>
+                    <h4 style="color: white; margin-bottom: 24px; font-size: 18px;">Навигация</h4>
+                    <ul style="list-style: none; line-height: 2;">
+                        <li><a href="index.html" style="color: inherit;">Главная</a></li>
+                        <li><a href="catalog.html" style="color: inherit;">Продукция</a></li>
+                        <li><a href="where-to-buy.html" style="color: inherit;">Где купить</a></li>
+                        <li><a href="about.html" style="color: inherit;">О заводе</a></li>
+                        <li><a href="technology.html" style="color: inherit;">Технологии</a></li>
+                        <li><a href="awards.html" style="color: inherit;">Награды</a></li>
+                        <li><a href="b2b.html" style="color: inherit;">Партнерам</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 style="color: white; margin-bottom: 24px; font-size: 18px;">Покупателям</h4>
+                    <ul style="list-style: none; line-height: 2;">
+                        <li><a href="#" style="color: inherit;">Горячая линия качества</a></li>
+                        <li><a href="#" style="color: inherit;">Вопросы и ответы</a></li>
+                        <li><a href="#" style="color: inherit;">Экскурсии на завод</a></li>
+                        <li><a href="#" style="color: inherit;">Вакансии</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 style="color: white; margin-bottom: 24px; font-size: 18px;">Контакты</h4>
+                    <div style="line-height: 2;">
+                        <p style="margin-bottom: 10px; display: flex; gap: 10px;"><i class="fa-solid fa-location-dot" style="color: var(--brand-blue);"></i> г. Копейск, ул. Сутягина, 29</p>
+                        <p style="margin-bottom: 10px; display: flex; gap: 10px;"><i class="fa-solid fa-phone" style="color: var(--brand-blue);"></i> +7 (351) 397-39-56</p>
+                        <p style="margin-bottom: 10px; display: flex; gap: 10px;"><i class="fa-solid fa-envelope" style="color: var(--brand-blue);"></i> manager@molzavod74.ru</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="text-align: center; padding-top: 30px; border-top: 1px solid rgba(255,255,255,0.1); font-size: 14px;">
+                <p>&copy; 2026 Копейский молочный завод. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../static/js/catalog.js"></script>
+
+</body>
+</html>

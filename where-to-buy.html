@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>География продаж — Копейский молочный завод</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Nunito:wght@800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="icon" href="../static/img/icon.jpg" sizes="32x32">
+
+    <link rel="stylesheet" href="../static/css/base.css">
+    <link rel="stylesheet" href="../static/css/where-to-buy.css">
+
+</head>
+<body>
+
+    <header>
+        <div class="container header-inner">
+            <a href="index.html" class="logo-container">
+                <img src="../static/img/logo.png" alt="Логотип КМЗ" class="logo-img">
+                <div class="logo-text">
+                    Копейский<br>молочный завод
+                    <span>Основан в 1958 году</span>
+                </div>
+            </a>
+
+            <nav>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="catalog.html">Продукция</a></li>
+                    <li><a href="where-to-buy.html" class="active">Где купить</a></li>
+                    <li><a href="about.html">О заводе</a></li>
+                    <li><a href="technology.html">Технологии</a></li>
+                    <li><a href="awards.html">Награды</a></li>
+                    <li><a href="b2b.html">Партнерам</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="where-to-buy.html" class="btn btn-outline" style="border: 2px solid var(--brand-blue); background: transparent; color: var(--brand-blue);">
+                    <i class="fa-solid fa-location-dot"></i>
+                </a>
+                <a href="b2b.html" class="btn btn-primary">Оставить заявку</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="geo-section">
+            <div class="container">
+                <div class="geo-intro">
+                    <h1 class="page-title">Где купить нашу продукцию</h1>
+                    <p>
+                        Свежая продукция Копейского молочного завода поставляется в магазины и торговые точки городов Челябинской области. 
+                        Посмотрите на карте, в каких населённых пунктах мы представлены.
+
+                    </p>
+                </div>
+
+                <div class="geo-layout">
+
+                    <div id="sales-map" aria-label="Карта поставок продукции Копейского молочного завода"></div>
+
+                    <aside class="geo-list-card">
+                        <h3><i class="fa-solid fa-map-location-dot"></i> Населённые пункты</h3>
+                        <ul class="city-list" id="city-list">
+                            <li data-key="korkino">
+                                <i class="fa-solid fa-location-dot"></i>
+                                <div>Коркино <small>город</small></div>
+                            </li>
+                            <li data-key="emanzhelinsk">
+                                <i class="fa-solid fa-location-dot"></i>
+                                <div>Еманжелинск <small>город</small></div>
+                            </li>
+                            <li data-key="chelyabinsk">
+                                <i class="fa-solid fa-location-dot"></i>
+                                <div>Челябинск <small>город</small></div>
+                            </li>
+                            <li data-key="kopeysk">
+                                <i class="fa-solid fa-location-dot"></i>
+                                <div>Копейск <small>город</small></div>
+                            </li>
+                            <li data-key="mias">
+                                <i class="fa-solid fa-location-dot"></i>
+                                <div>Миасское <small>село</small></div>
+                            </li>
+                            <li data-key="bazhovo">
+                                <i class="fa-solid fa-location-dot"></i>
+                                <div>Бажово <small>посёлок / жилой массив в составе Копейска</small></div>
+                            </li>
+                            <li data-key="gornyak">
+                                <i class="fa-solid fa-location-dot"></i>
+                                <div>Горняк <small>посёлок / микрорайон в составе Копейска</small></div>
+                            </li>
+                            <li data-key="potanino">
+                                <i class="fa-solid fa-location-dot"></i>
+                                <div>Потанино <small>посёлок / жилой массив в составе Копейска</small></div>
+                            </li>
+                        </ul>
+
+                        <div class="geo-note">
+                            <i class="fa-solid fa-circle-info"></i>
+                            <div>
+                                Ассортимент и наличие уточняйте в магазинах. Хотите стать партнёром?
+                                <a href="b2b.html" style="color: var(--brand-blue); font-weight: 600;">Оставьте заявку</a>.
+                            </div>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer style="background: var(--text-dark); color: #a0aab2; padding: 80px 0 30px; border-top: 5px solid var(--brand-blue); margin-top: 50px;">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: 2fr 1fr 1fr 1.5fr; gap: 40px; margin-bottom: 60px;">
+                <div>
+                    <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 20px; color: white;">
+                        <img src="../static/img/logo.png" style="width: 200px; border-radius: 8px; margin-top: -50px; padding: 4px;" alt="Логотип">
+                        <div class="logo-text" style="color: white;">
+                            Копейский<br>молочный завод
+                            <span style="color: var(--brand-green);">Основан в 1958 году</span>
+                        </div>
+                    </div>
+                    <p style="margin-bottom: 20px; font-size: 14px; line-height: 1.8;">Тепло родного края в каждом глотке. Натуральные молочные продукты из Челябинской области.</p>
+                </div>
+
+                <div>
+                    <h4 style="color: white; margin-bottom: 24px; font-size: 18px;">Навигация</h4>
+                    <ul style="list-style: none; line-height: 2;">
+                        <li><a href="index.html" style="color: inherit;">Главная</a></li>
+                        <li><a href="catalog.html" style="color: inherit;">Продукция</a></li>
+                        <li><a href="where-to-buy.html" style="color: inherit;">Где купить</a></li>
+                        <li><a href="about.html" style="color: inherit;">О заводе</a></li>
+                        <li><a href="technology.html" style="color: inherit;">Технологии</a></li>
+                        <li><a href="awards.html" style="color: inherit;">Награды</a></li>
+                        <li><a href="b2b.html" style="color: inherit;">Партнерам</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 style="color: white; margin-bottom: 24px; font-size: 18px;">Покупателям</h4>
+                    <ul style="list-style: none; line-height: 2;">
+                        <li><a href="#" style="color: inherit;">Горячая линия качества</a></li>
+                        <li><a href="#" style="color: inherit;">Вопросы и ответы</a></li>
+                        <li><a href="#" style="color: inherit;">Экскурсии на завод</a></li>
+                        <li><a href="#" style="color: inherit;">Вакансии</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 style="color: white; margin-bottom: 24px; font-size: 18px;">Контакты</h4>
+                    <div style="line-height: 2;">
+                        <p style="margin-bottom: 10px; display: flex; gap: 10px;"><i class="fa-solid fa-location-dot" style="color: var(--brand-blue);"></i> г. Копейск, ул. Сутягина, 29</p>
+                        <p style="margin-bottom: 10px; display: flex; gap: 10px;"><i class="fa-solid fa-phone" style="color: var(--brand-blue);"></i> +7 (351) 397-39-56</p>
+                        <p style="margin-bottom: 10px; display: flex; gap: 10px;"><i class="fa-solid fa-envelope" style="color: var(--brand-blue);"></i> manager@molzavod74.ru</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="text-align: center; padding-top: 30px; border-top: 1px solid rgba(255,255,255,0.1); font-size: 14px;">
+                <p>&copy; 2026 Копейский молочный завод. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://api-maps.yandex.ru/2.1/?apikey=f92825fc-d36e-4aab-8b05-b35a070a527f&lang=ru_RU" type="text/javascript"></script>
+    <script type="text/javascript" src="../static/js/where-to-buy.js"></script>
+
+</body>
+</html>

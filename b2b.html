@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Партнерам — Копейский молочный завод</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Nunito:wght@700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="icon" href="../static/img/icon.jpg" sizes="32x32">   
+
+    <link rel="stylesheet" href="../static/css/base.css">
+    <link rel="stylesheet" href="../static/css/b2b.css">
+
+</head>
+<body>
+
+    <header>
+        <div class="container header-inner">
+            <a href="index.html" class="logo-container">
+                <img src="../static/img/logo.png" alt="Логотип КМЗ" class="logo-img">
+                <div class="logo-text">
+                    Копейский<br>молочный завод
+                    <span>Основан в 1958 году</span>
+                </div>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="catalog.html">Продукция</a></li>
+                    <li><a href="where-to-buy.html">Где купить</a></li>
+                    <li><a href="about.html">О заводе</a></li>
+                    <li><a href="technology.html">Технологии</a></li>
+                    <li><a href="awards.html">Награды</a></li>
+                    <li><a href="b2b.html" class="active">Партнерам</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="where-to-buy.html" class="btn btn-outline"><i class="fa-solid fa-location-dot" style="margin-right: 6px;"></i>Найти магазин</a>
+                <a href="b2b.html" class="btn btn-primary">Оставить заявку</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="b2b-hero">
+            <div class="container">
+                <h1 class="page-title">Сотрудничество с заводом</h1>
+                <p>Надежные поставки свежей молочной продукции для вашего бизнеса. Работаем с магазинами, кафе, ресторанами, школами и детскими садами.</p>
+                <a href="#price-form" class="btn btn-primary" style="padding: 16px 40px; font-size: 16px;">Получить оптовый прайс</a>
+            </div>
+        </section>
+
+        <section class="segments-section container">
+            <div class="segments-grid">
+                <div class="segment-card">
+                    <div class="segment-icon"><i class="fa-solid fa-store"></i></div>
+                    <h3>Розничным магазинам</h3>
+                    <p>Широкий ассортимент (38 наименований), привлекательные цены и стабильные поставки. Продукция пользуется спросом у покупателей благодаря натуральному составу.</p>
+                </div>
+                <div class="segment-card">
+                    <div class="segment-icon"><i class="fa-solid fa-mug-hot"></i></div>
+                    <h3>HoReCa (Кафе и Рестораны)</h3>
+                    <p>Идеальное сырье для вашей кухни: сливки для кофе, сметана для соусов, творог для десертов. Регулярные доставки точно к открытию.</p>
+                </div>
+                <div class="segment-card">
+                    <div class="segment-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                    <h3>Школам и Детским садам</h3>
+                    <p>Полное соответствие ГОСТ, отсутствие растительных жиров и строгий контроль качества. Полный пакет документов для госзакупок.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="logistics-section">
+            <div class="logistics-inner">
+                <div class="logistics-text">
+                    <h2>Наша логистика</h2>
+                    <ul class="logistics-list">
+                        <li><i class="fa-solid fa-truck-fast"></i> <strong>Собственный автопарк рефрижераторов.</strong> Поддерживаем идеальный температурный режим от склада до вашей витрины.</li>
+                        <li><i class="fa-solid fa-sun"></i> <strong>Ежедневная утренняя доставка.</strong> Продукт на полке будет самым свежим — прямо с ночного розлива.</li>
+                        <li><i class="fa-solid fa-file-shield"></i> <strong>Полный пакет документов.</strong> Оформляем все сертификаты, декларации и работаем в системе «Меркурий».</li>
+                    </ul>
+                </div>
+                <div class="logistics-image">
+                    <img src="../static/img/refrigerator.png" alt="Логистика" style="border-radius: 24px; width: 100%; height: 400px; object-fit: cover; border: 6px solid rgba(255,255,255,0.1);">
+                </div>
+            </div>
+        </section>
+
+        <section class="form-section container" id="price-form">
+            <div class="form-wrapper">
+                <div class="section-title" style="margin-bottom: 30px;">
+                    <h2>Запросить прайс-лист</h2>
+                    <p>Заполните форму, и наш менеджер свяжется с вами для расчета условий.</p>
+                </div>
+                <form action="#" method="POST">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label>Тип бизнеса</label>
+                            <select required>
+                                <option value="" disabled selected>Выберите тип</option>
+                                <option>Розничный магазин</option>
+                                <option>Кафе / Ресторан / Пекарня</option>
+                                <option>Школа / Детский сад</option>
+                                <option>Оптовая закупка</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Город доставки</label>
+                            <input type="text" placeholder="Например: Копейск" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Ваше имя</label>
+                            <input type="text" placeholder="Иван Иванович" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Телефон</label>
+                            <input type="tel" placeholder="+7 (___) ___-__-__" required>
+                        </div>
+                        <div class="form-group full-width">
+                            <label>Примерный объем заказа (в литрах/кг в неделю)</label>
+                            <input type="text" placeholder="Оставьте пустым, если затрудняетесь ответить">
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Отправить запрос</button>
+                </form>
+            </div>
+        </section>
+
+        <section class="contacts-section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Контакты для партнеров</h2>
+                    <p>Свяжитесь с нами напрямую по интересующим вопросам</p>
+                </div>
+                
+                <div class="contacts-grid">
+                    <div class="contact-card director">
+                        <div class="contact-role">Генеральный директор</div>
+                        <div class="contact-name">Балмашнов Александр Николаевич</div>
+                        <div class="contact-info">
+                            <a href="tel:+73513973956"><i class="fa-solid fa-phone"></i> +7 (35139) 7-39-56</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-role">Главный инженер</div>
+                        <div class="contact-name">Балмашнов Виктор Александрович</div>
+                        <div class="contact-info">
+                            <a href="tel:+73513975798"><i class="fa-solid fa-phone"></i> тел./факс: +7 (35139) 7-57-98</a>
+                            <a href="mailto:engineer@molzavod74.ru"><i class="fa-solid fa-envelope"></i> engineer@molzavod74.ru</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-role">Главный бухгалтер</div>
+                        <div class="contact-name">Кандакова Елена Николаевна</div>
+                        <div class="contact-info">
+                            <a href="tel:+73513975798"><i class="fa-solid fa-phone"></i> +7 (35139) 7-57-98</a>
+                            <a href="tel:+73513973990"><i class="fa-solid fa-fax"></i> тел./факс: +7 (35139) 7-39-90</a>
+                            <a href="mailto:glavbuh@molzavod74.ru"><i class="fa-solid fa-envelope"></i> glavbuh@molzavod74.ru</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-role">Менеджер</div>
+                        <div class="contact-name">Сосновских Ирина Юрьевна</div>
+                        <div class="contact-info">
+                            <a href="tel:+73513977310"><i class="fa-solid fa-phone"></i> +7 (35139) 7-73-10</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-role">Начальник лаборатории</div>
+                        <div class="contact-name">Павличенко Юлия Анатольевна</div>
+                        <div class="contact-info">
+                            <a href="tel:+73513975613"><i class="fa-solid fa-phone"></i> +7 (35139) 7-56-13</a>
+                            <a href="mailto:lab@molzavod74.ru"><i class="fa-solid fa-envelope"></i> lab@molzavod74.ru</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-role">Специалист по ОТ</div>
+                        <div class="contact-name">Мухин Андрей Николаевич</div>
+                        <div class="contact-info">
+                            <a href="tel:+73513977310"><i class="fa-solid fa-phone"></i> +7 (35139) 7-73-10</a>
+                            <a href="mailto:ot@molzavod74.ru"><i class="fa-solid fa-envelope"></i> ot@molzavod74.ru</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-role">Экономист</div>
+                        <div class="contact-name">Носова Лариса Александровна</div>
+                        <div class="contact-info">
+                            <a href="tel:+73513975449"><i class="fa-solid fa-phone"></i> +7 (35139) 7-54-49</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="general-phones">
+                    <p><i class="fa-solid fa-phone-volume" style="color: var(--brand-blue, #4DA1FF);"></i> Приёмная: <a href="tel:+73513973956" style="color:inherit;">+7 (35139) 7-39-56</a></p>
+                    <p><i class="fa-solid fa-file-invoice-dollar" style="color: var(--brand-blue, #4DA1FF);"></i> Бухгалтерия: <a href="tel:+73513973990" style="color:inherit;">+7 (35139) 7-39-90</a></p>
+                    <p><i class="fa-solid fa-clipboard-list" style="color: var(--brand-blue, #4DA1FF);"></i> Приём заявок: <a href="tel:+73513975417" style="color:inherit;">+7 (35139) 7-54-17</a>, <a href="tel:+79630781313" style="color:inherit;">+7 (963) 078-13-13</a></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="requisites-section container">
+            <div class="requisites-box">
+                <h3><i class="fa-solid fa-building-columns" style="color: var(--brand-green, #75C043);"></i> Реквизиты компании</h3>
+                <div class="requisites-grid">
+                    <div><strong>Название:</strong> АО «Копейский молочный завод»</div>
+                    <div><strong>Юридический адрес:</strong> 456601, Россия, Челябинская область, г. Копейск, ул. Сутягина, 29</div>
+                    <div><strong>Тел.:</strong> +7 (351)-397-39-56</div>
+                    <div><strong>Тел./факс:</strong> +7 (351)-397-57-98</div>
+                    <div><strong>Банк:</strong> филиал ПАО «Челиндбанк» г.Копейска</div>
+                    <div><strong>р./с.:</strong> 40702810107280000265</div>
+                    <div><strong>Кор./с.:</strong> 30101810400000000711</div>
+                    <div><strong>БИК:</strong> 047501711</div>
+                    <div><strong>ИНН:</strong> 7411006629</div>
+                    <div><strong>КПП:</strong> 743001001</div>
+                    <div><strong>ОКПО:</strong> 00430309</div>
+                    <div><strong>ОКОНХ:</strong> 18221</div>
+                    <div style="grid-column: span 2; margin-top: 15px; padding-top: 15px; border-top: 1px dashed #ddd;">
+                        <strong>Генеральный директор:</strong> Балмашнов Александр Николаевич (действующий на основании устава)
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer style="background: var(--text-dark); color: #a0aab2; padding: 80px 0 30px; border-top: 5px solid var(--brand-blue); margin-top: 50px;">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: 2fr 1fr 1fr 1.5fr; gap: 40px; margin-bottom: 60px;">
+                <div>
+                    <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 20px; color: white;">
+                        <img src="../static/img/logo.png" style="width: 200px; border-radius: 8px; margin-top: -50px; padding: 4px;" alt="Логотип">
+                        <div class="logo-text" style="color: white;">
+                            Копейский<br>молочный завод
+                            <span style="color: var(--brand-green);">Основан в 1958 году</span>
+                        </div>
+                    </div>
+                    <p style="margin-bottom: 20px; font-size: 14px; line-height: 1.8;">Тепло родного края в каждом глотке. Натуральные молочные продукты из Челябинской области.</p>
+                </div>
+
+                <div>
+                    <h4 style="color: white; margin-bottom: 24px; font-size: 18px;">Навигация</h4>
+                    <ul style="list-style: none; line-height: 2;">
+                        <li><a href="index.html" style="color: inherit;">Главная</a></li>
+                        <li><a href="catalog.html" style="color: inherit;">Продукция</a></li>
+                        <li><a href="where-to-buy.html" style="color: inherit;">Где купить</a></li>
+                        <li><a href="about.html" style="color: inherit;">О заводе</a></li>
+                        <li><a href="technology.html" style="color: inherit;">Технологии</a></li>
+                        <li><a href="awards.html" style="color: inherit;">Награды</a></li>
+                        <li><a href="b2b.html" style="color: inherit;">Партнерам</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 style="color: white; margin-bottom: 24px; font-size: 18px;">Покупателям</h4>
+                    <ul style="list-style: none; line-height: 2;">
+                        <li><a href="#" style="color: inherit;">Горячая линия качества</a></li>
+                        <li><a href="#" style="color: inherit;">Вопросы и ответы</a></li>
+                        <li><a href="#" style="color: inherit;">Экскурсии на завод</a></li>
+                        <li><a href="#" style="color: inherit;">Вакансии</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 style="color: white; margin-bottom: 24px; font-size: 18px;">Контакты</h4>
+                    <div style="line-height: 2;">
+                        <p style="margin-bottom: 10px; display: flex; gap: 10px;"><i class="fa-solid fa-location-dot" style="color: var(--brand-blue);"></i> г. Копейск, ул. Сутягина, 29</p>
+                        <p style="margin-bottom: 10px; display: flex; gap: 10px;"><i class="fa-solid fa-phone" style="color: var(--brand-blue);"></i> +7 (351) 397-39-56</p>
+                        <p style="margin-bottom: 10px; display: flex; gap: 10px;"><i class="fa-solid fa-envelope" style="color: var(--brand-blue);"></i> manager@molzavod74.ru</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="text-align: center; padding-top: 30px; border-top: 1px solid rgba(255,255,255,0.1); font-size: 14px;">
+                <p>&copy; 2026 Копейский молочный завод. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
