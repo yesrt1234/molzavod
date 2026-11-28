@@ -351,3 +351,68 @@ footer {
         font-size: 12px;
     }
 }
+
+/* Кнопка-бургер (по умолчанию скрыта на ПК) */
+.mobile-menu-btn {
+    display: none;
+    background: transparent;
+    border: none;
+    font-size: 24px;
+    color: var(--text-dark);
+    cursor: pointer;
+    padding: 10px;
+    z-index: 1001;
+    transition: var(--transition);
+}
+
+/* =========================================
+   МОБИЛЬНАЯ НАВИГАЦИЯ (АДАПТИВ)
+   ========================================= */
+@media (max-width: 992px) {
+    /* Показываем кнопку-бургер */
+    .mobile-menu-btn {
+        display: block;
+    }
+
+    /* Стили для выезжающего меню */
+    header nav {
+        display: block; /* Включаем обратно, но прячем за экраном */
+        position: fixed;
+        top: 0;
+        right: -100%; /* Прячем вправо за экран */
+        width: 280px;
+        height: 100vh;
+        background: #ffffff;
+        box-shadow: -5px 0 20px rgba(0,0,0,0.1);
+        padding: 80px 20px 20px;
+        transition: right 0.3s ease;
+        z-index: 1000;
+    }
+
+    /* Класс, который добавляется через JS для открытия меню */
+    header nav.is-open {
+        right: 0; /* Выезжает на экран */
+    }
+
+    /* Стили списка внутри мобильного меню */
+    header nav ul {
+        flex-direction: column;
+        gap: 15px;
+        align-items: flex-start;
+    }
+
+    header nav ul li {
+        width: 100%;
+    }
+
+    header nav ul li a {
+        display: block;
+        font-size: 18px;
+        padding: 10px 0;
+        border-bottom: 1px solid #eee;
+    }
+    
+    header nav ul li a::after {
+        display: none; /* Убираем полоску при наведении на мобильных */
+    }
+}
