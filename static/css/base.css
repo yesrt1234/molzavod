@@ -354,3 +354,38 @@ footer {
     .footer-logo-wrap img { width: 120px !important; margin-top: 0 !important; }
     .footer-bottom { font-size: 12px; }
 }
+
+/* Базовые стили для кнопки "Оставить заявку" */
+.header-btn-call {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+/* Сжимаем кнопку на экранах меньше 1100px */
+@media (max-width: 1100px) {
+    .header-btn-call {
+        padding: 10px 14px !important;
+        width: 44px;
+        height: 44px;
+        border-radius: 50%;
+    }
+    
+    .header-btn-call .btn-text {
+        display: none;
+    }
+    
+    .header-btn-call i {
+        margin: 0;
+        font-size: 16px;
+    }
+}
+
+/* На мобильных (до 768px) скрываем обе кнопки, оставляя только бургер */
+@media (max-width: 768px) {
+    .header-btn-loc,
+    .header-btn-call {
+        display: none !important;
+    }
+}
