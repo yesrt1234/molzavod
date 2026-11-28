@@ -1,0 +1,353 @@
+/* =========================================
+   ПЕРЕМЕННЫЕ И СБРОС
+   ========================================= */
+:root {
+    --bg-base: #F7FAFC; 
+    --bg-cream: #F0FAF4; 
+    --brand-blue: #4DA1FF;
+    --brand-green: #75C043;
+    --text-dark: #1E2A38;
+    --text-gray: #5C6B7A;
+    --card-radius: 24px;
+    --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --shadow-sm: 0 4px 15px rgba(30, 42, 56, 0.04);
+    --shadow-md: 0 10px 30px rgba(30, 42, 56, 0.08);
+    --shadow-lg: 0 20px 40px rgba(77, 161, 255, 0.15);
+}
+h1 {
+    font-family: 'Manrope', sans-serif;
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -0.03em;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-base);
+    /* Текстура из точек для фона */
+    background-image: radial-gradient(#d0dbe5 1px, transparent 1px);
+    background-size: 30px 30px;
+    color: var(--text-dark);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* Острый, современный шрифт для заголовков */
+h1, h2, h3, h4 {
+    font-family: 'Manrope', sans-serif;
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -0.03em;
+}
+
+a { text-decoration: none; color: inherit; transition: var(--transition); }
+img { max-width: 100%; display: block; }
+
+.container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 24px;
+    position: relative;
+    z-index: 2;
+}
+
+/* =========================================
+   КНОПКИ
+   ========================================= */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px 32px;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 15px;
+    cursor: pointer;
+    transition: var(--transition);
+    border: none;
+    font-family: 'Inter', sans-serif;
+}
+
+.btn-primary {
+    background-color: var(--brand-blue);
+    color: white;
+    box-shadow: 0 8px 20px rgba(77, 161, 255, 0.3);
+}
+.btn-primary:hover {
+    background-color: #3588E5;
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px rgba(77, 161, 255, 0.4);
+}
+
+.btn-secondary {
+    background-color: var(--brand-green);
+    color: white;
+    box-shadow: 0 8px 20px rgba(117, 192, 67, 0.3);
+}
+.btn-secondary:hover {
+    background-color: #60A633;
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    background-color: transparent;
+    border: 2px solid var(--brand-blue);
+    color: var(--brand-blue);
+}
+.btn-outline:hover {
+    background-color: var(--brand-blue);
+    color: white;
+}
+
+/* =========================================
+   ШАПКА САЙТА (Header)
+   ========================================= */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 15px 0;
+    z-index: 1000;
+}
+
+.header-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    padding: 10px 24px;
+    border-radius: 100px;
+    box-shadow: var(--shadow-sm);
+    border: 1px solid rgba(255,255,255,0.5);
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-img {
+    width: 56px;             /* оптимальный размер, чтобы лого не было слишком мелким */
+    height: 56px;
+    background: linear-gradient(135deg, #4fa3d1 0%,  #4DA1FF 100%); /* голубой градиент */
+    border-radius: 50%;      /* делает иконку круглой */
+    padding: 6px;            /* отступ от краев круга, чтобы кувшин не упирался в границы */
+    object-fit: contain;     /* логотип впишется целиком без искажений */
+    box-sizing: border-box;  /* чтобы padding не раздувал размер круга */
+}
+
+
+.logo-text {
+    font-family: sans-serif;
+    font-weight: 800;
+    font-size: 15px;
+    line-height: 1.1;
+    color: var(--text-dark);
+    letter-spacing: -0.02em;
+    text-transform: uppercase;
+}
+.logo-text span {
+    display: block;
+    font-size: 10px;
+    font-weight: 600;
+    color: var(--brand-green);
+    margin-top: 3px;
+    letter-spacing: 0.5px;
+    font-family: 'Inter', sans-serif;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 24px;
+}
+
+nav a {
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--text-dark);
+    position: relative;
+}
+
+nav a::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--brand-blue);
+    transition: var(--transition);
+}
+nav a:hover::after, nav a.active::after { width: 100%; }
+
+.header-actions {
+    display: flex;
+    gap: 10px;
+}
+.header-actions .btn {
+    padding: 10px 20px;
+    font-size: 13px;
+}
+
+/* =========================================
+   ПОДВАЛ (Footer)
+   ========================================= */
+footer {
+    background: var(--text-dark);
+    color: #a0aab2;
+    padding: 80px 0 30px;
+    border-top: 5px solid var(--brand-blue);
+    margin-top: 50px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1.5fr;
+    gap: 40px;
+    margin-bottom: 60px;
+}
+
+.footer-logo-wrap {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.footer-logo-wrap img {
+    width: 60px;
+    border-radius: 8px;
+    background: white;
+    padding: 4px;
+}
+
+.footer-col h4 {
+    color: white;
+    margin-bottom: 24px;
+    font-size: 18px;
+}
+
+.footer-col ul {
+    list-style: none;
+    line-height: 2;
+}
+
+.footer-col a { color: inherit; }
+.footer-col a:hover { color: var(--brand-blue); }
+
+.footer-contacts p {
+    margin-bottom: 10px;
+    display: flex;
+    gap: 10px;
+}
+
+.footer-contacts i { color: var(--brand-blue); }
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 30px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    font-size: 14px;
+}
+
+/* Общий стиль для главных заголовков страниц */
+.page-title {
+    font-family: 'Manrope', sans-serif;
+    font-weight: 800;
+    font-size: 52px;
+    line-height: 1.15;
+    letter-spacing: -0.03em; /* Делает шрифт более плотным и острым */
+    color: var(--text-dark, #1E2A38);
+    margin-bottom: 20px;
+    text-align:left;
+}
+
+/* =========================================
+   ГЛОБАЛЬНАЯ АДАПТИВНОСТЬ
+   ========================================= */
+@media (max-width: 992px) {
+    /* Отключаем фиксированную ширину контейнера, если она мешает */
+    .container {
+        padding: 0 16px;
+    }
+
+    /* Шапка */
+    header .header-inner {
+        padding: 10px 16px;
+        gap: 10px;
+    }
+
+    /* Скрываем стандартное меню на мобильных */
+    header nav {
+        display: none; 
+    }
+
+    /* Кнопки в шапке делаем меньше */
+    .header-actions .btn {
+        padding: 8px 16px;
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 768px) {
+    /* Заголовки */
+    h1, .page-title {
+        font-size: 32px !important;
+        line-height: 1.2;
+    }
+    h2 {
+        font-size: 26px;
+    }
+    h3 {
+        font-size: 20px;
+    }
+
+    /* Логотип в шапке */
+    .logo-img {
+        width: 44px;
+        height: 44px;
+        padding: 4px;
+    }
+    .logo-text {
+        font-size: 13px;
+    }
+    .logo-text span {
+        font-size: 9px;
+    }
+
+    /* Кнопки на весь экран, чтобы было удобно нажимать пальцем */
+    .hero-buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+    .hero-buttons .btn {
+        width: 100%;
+    }
+
+    /* Подвал */
+    .footer-grid,
+    footer > div > div[style*="display: grid"] {
+        grid-template-columns: 1fr !important; /* Принудительно в одну колонку */
+        gap: 30px !important;
+    }
+    
+    .footer-logo-wrap img {
+        width: 120px !important;
+        margin-top: 0 !important;
+    }
+
+    .footer-bottom {
+        font-size: 12px;
+    }
+}

@@ -1,0 +1,443 @@
+
+.catalog-header-section {
+    padding: 140px 0 40px;
+    background: linear-gradient(135deg, var(--bg-main) 0%, #E6F4FA 100%);
+    text-align: center;
+}
+
+.page-subtitle {
+    font-size: 18px;
+    color: var(--text-gray);
+    max-width: 600px;
+    margin: 0 auto 40px;
+}
+
+.category-block { margin-bottom: 60px; }
+        .category-title {
+            font-size: 28px;
+            color: var(--text-dark);
+            margin-bottom: 30px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--brand-blue);
+            display: inline-block;
+        }
+
+.filters-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    background: white;
+    padding: 15px 25px;
+    border-radius: 50px;
+    box-shadow: var(--shadow-soft);
+    margin-top: 20px;
+}
+
+.filter-group {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    background: transparent;
+    border: 2px solid transparent;
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--text-gray);
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.filter-btn:hover {
+    color: var(--brand-blue);
+    background: rgba(77, 161, 255, 0.05);
+}
+
+.filter-btn.active {
+    background-color: var(--brand-blue);
+    color: white;
+    box-shadow: 0 4px 10px rgba(77, 161, 255, 0.3);
+}
+
+.filter-dropdowns {
+    display: flex;
+    gap: 15px;
+}
+
+.filter-select {
+    padding: 10px 15px;
+    border-radius: 30px;
+    border: 1px solid rgba(30, 42, 56, 0.1);
+    background: var(--bg-main);
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text-dark);
+    cursor: pointer;
+    outline: none;
+    transition: var(--transition);
+}
+
+.filter-select:hover {
+    border-color: var(--brand-blue);
+}
+
+/* --- СЕТКА КАТАЛОГА --- */
+.catalog-section {
+    padding: 60px 0 100px;
+}
+
+.catalog-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.catalog-card {
+    background: white;
+    border-radius: var(--card-radius);
+    padding: 20px;
+    box-shadow: var(--shadow-soft);
+    transition: var(--transition);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid rgba(77, 161, 255, 0.1);
+}
+
+.catalog-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-hover);
+    border-color: rgba(77, 161, 255, 0.3);
+}
+
+.catalog-tag {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    z-index: 2;
+    text-transform: uppercase;
+    color: white;
+}
+
+.catalog-tag.hit {
+    background-color: var(--brand-blue);
+}
+
+.catalog-tag.fresh {
+    background-color: var(--brand-green);
+}
+
+.catalog-image {
+    height: 220px;
+    background-color: var(--bg-cream);
+    border-radius: 16px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.catalog-image img {
+    height: 75%;
+    object-fit: contain;
+    transition: var(--transition);
+}
+
+.catalog-card:hover .catalog-image img {
+    transform: scale(1.1);
+}
+
+.catalog-info {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.catalog-info h3 {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.catalog-meta {
+    font-size: 14px;
+    color: var(--text-gray);
+    margin-bottom: 12px;
+}
+
+.catalog-taste {
+    font-size: 13px;
+    color: var(--brand-green);
+    font-weight: 600;
+    margin-bottom: 20px;
+    flex-grow: 1;
+}
+
+.catalog-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: auto;
+}
+
+.catalog-price {
+    font-size: 22px;
+    font-weight: 800;
+    color: var(--text-dark);
+}
+
+.btn-sm {
+    padding: 8px 16px;
+    font-size: 13px;
+}
+
+
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(30, 42, 56, 0.7);
+    backdrop-filter: blur(5px);
+    z-index: 2000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: var(--transition);
+}
+
+.modal-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.modal-content {
+    background: white;
+    border-radius: var(--card-radius);
+    width: 90%;
+    max-width: 900px;
+    max-height: 90vh;
+    overflow-y: auto;
+    position: relative;
+    padding: 40px;
+    transform: translateY(20px);
+    transition: var(--transition);
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.2);
+}
+
+.modal-overlay.active .modal-content {
+    transform: translateY(0);
+}
+
+.modal-close {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: var(--bg-main);
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    font-size: 20px;
+    color: var(--text-gray);
+    cursor: pointer;
+    transition: var(--transition);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-close:hover {
+    background: #FFECEB;
+    color: #FF4D4D;
+    transform: rotate(90deg);
+}
+
+.modal-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 40px;
+}
+
+.modal-img-container {
+    background: var(--bg-cream);
+    border-radius: 16px;
+    padding: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.modal-img-container img {
+    width: 100%;
+    max-width: 250px;
+    object-fit: contain;
+}
+
+.modal-badge {
+    position: absolute;
+    bottom: 20px;
+    background: var(--brand-green);
+    color: white;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.modal-info h2 {
+    font-size: 32px;
+    margin-bottom: 16px;
+}
+
+.modal-desc {
+    font-size: 15px;
+    color: var(--text-gray);
+    margin-bottom: 24px;
+    line-height: 1.6;
+}
+
+.modal-characteristics {
+    background: var(--bg-main);
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 24px;
+}
+
+.char-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.char-item:last-child {
+    margin-bottom: 0;
+}
+
+.char-label {
+    color: var(--text-gray);
+}
+
+.char-value {
+    font-weight: 600;
+    color: var(--text-dark);
+}
+
+.kbju-block h4 {
+    font-size: 16px;
+    margin-bottom: 16px;
+    color: var(--text-dark);
+}
+
+.kbju-bars {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.kbju-item {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.kbju-item span {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.bar {
+    width: 100%;
+    height: 8px;
+    background: var(--bg-cream);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.fill {
+    height: 100%;
+    border-radius: 4px;
+    transition: width 0.5s ease-in-out;
+}
+
+.modal-actions {
+    margin-top: 30px;
+}
+
+.modal-actions .btn {
+    width: 100%;
+}
+
+@media (max-width: 768px) {
+    .catalog-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px; 
+    }
+
+    .catalog-card {
+        display: flex;
+        flex-direction: column;
+        height: 100%; 
+    }
+
+    .catalog-image {
+        width: 100%;
+        height: 140px; 
+        padding: 10px;
+    }
+
+    .catalog-image img {
+        max-height: 100%;
+        object-fit: contain;
+    }
+
+    .catalog-info {
+        padding: 12px;
+        flex-grow: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .catalog-info h3 {
+        font-size: 14px; 
+        margin-bottom: 4px;
+        line-height: 1.3;
+    }
+
+    .catalog-meta {
+        font-size: 12px; 
+        margin-bottom: 10px;
+    }
+
+    .catalog-bottom {
+        margin-top: auto;
+    }
+
+    .catalog-bottom .btn {
+        width: 100%;
+        padding: 8px 5px;
+        font-size: 12px;
+        border-width: 1px !important; 
+    }
+    
+    .catalog-tag {
+        font-size: 10px;
+        padding: 4px 8px;
+    }
+}

@@ -1,0 +1,397 @@
+/* =========================================
+   HERO SECTION (Крупное фото на весь экран)
+   ========================================= */
+.about-hero-editorial {
+    position: relative;
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    padding-top: 80px;
+    overflow: hidden;
+}
+
+.hero-bg {
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-size: cover;
+    background-position: center;
+    z-index: 1;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: linear-gradient(to right, rgba(30, 42, 56, 0.8) 0%, rgba(30, 42, 56, 0.3) 100%);
+    z-index: 2;
+}
+
+.hero-content-editorial {
+    position: relative;
+    z-index: 3;
+    color: white;
+    max-width: 1300px;
+}
+
+.hero-content-editorial .page-title {
+    font-size: 72px;
+    line-height: 1.1;
+    margin-bottom: 24px;
+    color: white;
+}
+
+.hero-content-editorial .page-subtitle {
+    font-size: 20px;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.9);
+    max-width: 600px;
+}
+
+/* =========================================
+   FOUNDER SECTION (Стиль интервью)
+   ========================================= */
+.founder-editorial {
+    padding: 120px 24px;
+}
+
+.founder-grid-editorial {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 80px;
+    align-items: center;
+}
+
+.founder-image-wrap img {
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: var(--shadow-lg);
+    object-fit: cover;
+}
+
+.founder-text-wrap {
+    position: relative;
+}
+
+.quote-mark {
+    font-family: 'Playfair Display', serif;
+    font-size: 120px;
+    line-height: 0;
+    color: var(--brand-blue);
+    margin-bottom: 40px;
+    margin-top: 40px;
+    opacity: 0.3;
+}
+
+.founder-quote-text {
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 1.5;
+    color: var(--text-dark);
+    margin-bottom: 30px;
+    font-family: 'Nunito', sans-serif;
+}
+
+.founder-desc-text {
+    font-size: 17px;
+    color: var(--text-gray);
+    line-height: 1.8;
+    margin-bottom: 40px;
+}
+
+.founder-signature span {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 28px;
+    color: var(--text-dark);
+    display: block;
+    margin-bottom: 5px;
+}
+
+.founder-signature p {
+    font-size: 14px;
+    color: var(--text-gray);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* =========================================
+   HISTORY SECTION (Чередование)
+   ========================================= */
+.history-editorial {
+    padding: 80px 0 120px;
+    background: white;
+}
+
+.editorial-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+    margin-bottom: 120px;
+}
+
+.editorial-row:last-child {
+    margin-bottom: 0;
+}
+
+/* Реверс для четных строк */
+.editorial-row.reverse .editorial-text {
+    order: 2;
+}
+.editorial-row.reverse .editorial-image {
+    order: 1;
+}
+
+.editorial-year {
+    font-family: 'Nunito', sans-serif;
+    font-size: 80px;
+    font-weight: 900; 
+    line-height: 1;
+    margin-bottom: 20px;
+}
+
+.editorial-text h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: var(--text-dark);
+}
+
+.editorial-text p {
+    font-size: 17px;
+    color: var(--text-gray);
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.editorial-image img {
+    width: 100%;
+    border-radius: 20px;
+    object-fit: cover;
+    height: 500px; /* Фиксированная высота для ровности */
+    box-shadow: var(--shadow-sm);
+}
+
+/* =========================================
+   MODERN FACTS (Цифры)
+   ========================================= */
+.modern-facts {
+    padding: 100px 0;
+    background: var(--bg-base);
+}
+
+.text-center { text-align: center; }
+
+.section-title {
+    font-size: 48px;
+    margin-bottom: 60px;
+}
+
+.facts-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    margin-bottom: 60px;
+}
+
+.fact-number {
+    font-family: 'Nunito', sans-serif;
+    font-size: 64px;
+    font-weight: 900;
+    color: var(--brand-blue);
+    line-height: 1;
+    margin-bottom: 10px;
+}
+
+.fact-label {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--text-dark);
+}
+
+.modern-desc {
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 18px;
+    color: var(--text-gray);
+    line-height: 1.8;
+}
+
+/* =========================================
+   TOUR BANNER
+   ========================================= */
+.tour-section {
+    padding: 100px 24px;
+}
+
+.tour-banner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: white;
+    border-radius: 30px;
+    overflow: hidden;
+    box-shadow: var(--shadow-lg);
+}
+
+.tour-banner-img {
+    background-size: cover;
+    background-position: center;
+    min-height: 400px;
+}
+
+.tour-banner-content {
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.tour-banner-content h3 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.tour-banner-content p {
+    font-size: 17px;
+    color: var(--text-gray);
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.rebranding-section {
+            padding: 80px 0;
+            background: linear-gradient(135deg, #f0f4f8 0%, #e6f4fa 100%);
+            border-radius: 40px;
+            margin: 40px 24px 80px;
+            box-shadow: var(--shadow-md);
+        }
+
+        .rebranding-content {
+            max-width: 1000px;
+            margin: 0 auto;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .rebranding-content h2 {
+            font-size: 38px;
+            color: var(--text-dark);
+            margin-bottom: 20px;
+        }
+
+        .rebranding-content > p {
+            font-size: 18px;
+            color: var(--text-gray);
+            margin-bottom: 50px;
+            line-height: 1.6;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .logo-evolution {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 40px;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+        }
+
+        /* Контейнер для старого логотипа */
+        .logo-box.old {
+            background: #e8e8e8 url('https://www.transparenttextures.com/patterns/cubes.png'); /* Легкая фактура бумаги */
+            padding: 40px;
+            border-radius: 24px;
+            box-shadow: inset 0 0 20px rgba(0,0,0,0.05), var(--shadow-sm);
+            border: 4px solid white;
+            position: relative;
+            transition: var(--transition);
+        }
+
+        /* Контейнер для нового логотипа */
+        .logo-box.new {
+            background-color: #4DA1FF;
+            padding: 40px;
+            border-radius: 24px;
+            box-shadow: 0 20px 40px rgba(77, 161, 255, 0.2);
+            border: 4px solid var(--brand-blue);
+            position: relative;
+            transition: var(--transition);
+        }
+
+        .logo-box:hover {
+            transform: translateY(-10px);
+        }
+
+        .logo-box img {
+            max-width: 240px;
+            height: auto;
+            object-fit: contain;
+            display: block;
+        }
+
+        .logo-box.old img {
+            filter: sepia(0.2) contrast(1.1); /* Легкий эффект старины */
+            opacity: 0.9;
+        }
+
+        /* Стрелка между логотипами */
+        .logo-arrow {
+            font-size: 40px;
+            color: var(--brand-blue);
+            animation: pulseArrow 2s infinite;
+        }
+
+        /* =========================================
+   ДВЕ КОЛОНКИ В HERO (ТЕКСТ + ЛОГОТИП)
+   ========================================= */
+
+.about-hero-flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    max-width: 1140px;
+    width: 100%;
+    
+}
+
+.about-hero-text {
+    flex: 1; 
+    max-width: 900px; 
+    text-align: left;
+}
+
+.about-hero-logo {
+    flex: 0 1 50%; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.about-hero-logo img {
+    width: 100%;
+    max-width: 600px;
+    object-fit: contain;
+    filter: drop-shadow(0 20px 30px rgba(0, 0, 0, 0.5));
+    animation: floatLogo 4s ease-in-out infinite;
+}
+
+@media (max-width: 992px) {
+    .about-hero-flex { flex-direction: column; text-align: center; gap: 30px; }
+    .about-hero-logo img { max-width: 250px; margin: 0 auto; }
+    .founder-grid-editorial { grid-template-columns: 1fr; gap: 30px; }
+    .founder-image-wrap { max-width: 400px; margin: 0 auto; }
+    .editorial-row, .editorial-row.reverse { display: flex; flex-direction: column-reverse; gap: 30px; }
+    .editorial-image img { width: 100%; border-radius: var(--card-radius); }
+    .logo-evolution { flex-direction: column; gap: 20px; }
+    .logo-arrow i { transform: rotate(90deg); }
+    .facts-grid { grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .tour-banner { grid-template-columns: 1fr; }
+    .tour-banner-img { height: 200px; }
+}
+
+@media (max-width: 768px) {
+    .facts-grid { grid-template-columns: 1fr; }
+    .fact-number { font-size: 40px; }
+}

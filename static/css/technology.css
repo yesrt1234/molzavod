@@ -1,0 +1,217 @@
+
+        .tech-header {
+            padding: 160px 0 80px;
+            background: linear-gradient(135deg, var(--bg-base) 0%, #E6F4FA 100%);
+            text-align: center;
+        }
+
+        .page-subtitle {
+            font-size: 18px;
+            color: var(--text-gray);
+            max-width: 700px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        .tech-img-wrap {
+            width: 100%;
+            height: 100%;
+            border-radius: var(--card-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            background-color: #E2E8F0; 
+        }
+
+        .tech-img-wrap img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; 
+            display: block;
+            transition: transform 0.5s ease;
+        }
+
+        .tech-img-wrap:hover img {
+            transform: scale(1.05); 
+        }
+
+        .main-banner-photo {
+            max-width: 1280px;
+            margin: -40px auto 40px;
+            padding: 0 24px;
+            height: 450px;
+            position: relative;
+            z-index: 2;
+        }
+
+
+        .process-section {
+            padding: 60px 0;
+            background: white;
+            border-radius: 40px;
+            margin: 0 24px 80px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-header h2 {
+            font-size: 38px;
+            margin-bottom: 16px;
+        }
+
+        .process-steps {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .process-step {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            background: var(--bg-base);
+            padding: 30px;
+            border-radius: 24px;
+            transition: var(--transition);
+            border: 1px solid transparent;
+        }
+
+        .process-step:hover {
+            background: white;
+            border-color: rgba(77, 161, 255, 0.3);
+            box-shadow: var(--shadow-md);
+            transform: translateX(10px);
+        }
+
+        .step-number {
+            font-family: 'Manrope', sans-serif;
+            font-size: 36px;
+            font-weight: 800;
+            color: var(--brand-blue);
+            background: white;
+            width: 70px;
+            height: 70px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 20px;
+            flex-shrink: 0;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .step-content h3 { font-size: 22px; margin-bottom: 8px; color: var(--text-dark); }
+        .step-content p { font-size: 15px; color: var(--text-gray); line-height: 1.6; }
+
+
+        .modernization-section {
+            padding: 80px 0;
+        }
+
+        .modern-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: stretch;
+        }
+
+        .modern-card {
+            background: white;
+            padding: 40px;
+            border-radius: 30px;
+            box-shadow: var(--shadow-md);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .modern-icon { font-size: 40px; margin-bottom: 20px; color: var(--brand-blue); }
+        .modern-card h3 { font-size: 26px; margin-bottom: 16px; }
+        .modern-card p { font-size: 16px; line-height: 1.7; color: var(--text-gray); }
+        
+        .modern-list { list-style: none; margin-top: 20px; }
+        .modern-list li { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 12px; font-size: 15px; font-weight: 500; }
+        .modern-list i { color: var(--brand-green); margin-top: 4px; }
+
+
+        .region-section {
+            padding: 80px 0;
+            background: var(--text-dark);
+            color: white;
+            border-radius: 40px;
+            margin: 0 24px 80px;
+        }
+
+        .region-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: stretch; 
+            margin-bottom: 60px;
+        }
+
+        .region-text {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .region-text h2 {
+            font-size: 38px;
+            margin-bottom: 24px;
+            color: white;
+        }
+
+        .region-text p {
+            font-size: 16px;
+            color: rgba(255, 255, 255, 0.8);
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+        .region-stats {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .region-stat-box {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 30px 20px;
+            border-radius: 20px;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .region-stat-number {
+            font-family: 'Manrope', sans-serif;
+            font-size: 42px;
+            font-weight: 800;
+            color: var(--brand-green);
+            line-height: 1;
+            margin-bottom: 10px;
+        }
+
+        .region-stat-text { font-size: 14px; font-weight: 600; color: white; }
+
+    @media (max-width: 992px) {
+    .process-steps { grid-template-columns: 1fr; }
+    .modern-grid { grid-template-columns: 1fr; }
+    .modern-grid .tech-img-wrap { margin-top: 20px; }
+    .region-grid { grid-template-columns: 1fr; gap: 30px; }
+    .region-stats { grid-template-columns: repeat(2, 1fr); }
+    .tech-img-wrap img { height: 300px; }
+}
+
+@media (max-width: 768px) {
+    .region-stats { grid-template-columns: 1fr; }
+    .process-step { flex-direction: column; gap: 10px; }
+    .step-number { font-size: 36px; }
+}
