@@ -365,21 +365,30 @@ footer {
     transition: var(--transition);
 }
 
-/* =========================================
-   МОБИЛЬНАЯ НАВИГАЦИЯ (АДАПТИВ)
-   ========================================= */
+/* По умолчанию (на широких экранах) бургер строго скрыт */
+.mobile-menu-btn {
+    display: none !important;
+    background: transparent;
+    border: none;
+    font-size: 24px;
+    color: var(--text-dark);
+    cursor: pointer;
+    padding: 10px;
+    z-index: 1001;
+}
+
+/* Показываем бургер ТОЛЬКО на экранах меньше 992px */
 @media (max-width: 992px) {
-    /* Показываем кнопку-бургер */
     .mobile-menu-btn {
-        display: block;
+        display: block !important;
     }
 
-    /* Стили для выезжающего меню */
+    /* Оформляем выезжающее меню */
     header nav {
-        display: block; /* Включаем обратно, но прячем за экраном */
-        position: fixed;
+        display: block !important;
+        position: fixed !important;
         top: 0;
-        right: -100%; /* Прячем вправо за экран */
+        right: -100%; 
         width: 280px;
         height: 100vh;
         background: #ffffff;
@@ -389,12 +398,10 @@ footer {
         z-index: 1000;
     }
 
-    /* Класс, который добавляется через JS для открытия меню */
     header nav.is-open {
-        right: 0; /* Выезжает на экран */
+        right: 0 !important;
     }
 
-    /* Стили списка внутри мобильного меню */
     header nav ul {
         flex-direction: column;
         gap: 15px;
@@ -408,11 +415,12 @@ footer {
     header nav ul li a {
         display: block;
         font-size: 18px;
-        padding: 10px 0;
+        padding: 12px 0;
         border-bottom: 1px solid #eee;
+        color: var(--text-dark);
     }
     
     header nav ul li a::after {
-        display: none; /* Убираем полоску при наведении на мобильных */
+        display: none;
     }
 }
