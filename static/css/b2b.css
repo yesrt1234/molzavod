@@ -1,294 +1,416 @@
+.b2b-hero {
+    padding: 160px 0 80px;
+    background: linear-gradient(135deg, var(--bg-main, #F8FDFE) 0%, #E6F4FA 100%);
+    text-align: center;
+}
 
-        .b2b-hero {
-            padding: 160px 0 80px;
-            background: linear-gradient(135deg, var(--bg-main, #F8FDFE) 0%, #E6F4FA 100%);
-            text-align: center;
-        }
-        .b2b-hero h1 {
-            font-size: 52px;
-            margin-bottom: 20px;
-            color: var(--text-dark, #1E2A38);
-        }
-        .b2b-hero p {
-            font-size: 20px;
-            color: var(--text-gray, #5C6B7A);
-            max-width: 700px;
-            margin: 0 auto 30px;
-        }
+.b2b-hero h1 {
+    font-size: 52px;
+    margin-bottom: 20px;
+    color: var(--text-dark, #1E2A38);
+}
 
-        .section-title {
-            text-align: center;
-            margin-bottom: 50px;
-        }
-        .section-title h2 {
-            font-size: 38px;
-            margin-bottom: 16px;
-            color: var(--text-dark, #1E2A38);
-        }
-        .section-title p {
-            font-size: 18px;
-            color: var(--text-gray, #5C6B7A);
-        }
+.b2b-hero p {
+    font-size: 20px;
+    color: var(--text-gray, #5C6B7A);
+    max-width: 700px;
+    margin: 0 auto 30px;
+}
 
-        .segments-section {
-            padding: 80px 0;
-        }
-        .segments-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 30px;
-            margin-bottom: 80px;
-        }
-        .segment-card {
-            background: white;
-            border-radius: 24px;
-            padding: 40px 30px;
-            box-shadow: 0 10px 30px rgba(30, 42, 56, 0.05);
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-            border: 1px solid rgba(77, 161, 255, 0.1);
-            text-align: center;
-        }
-        .segment-card:hover {
-            transform: translateY(-10px);
-            box-shadow: 0 20px 40px rgba(77, 161, 255, 0.15);
-        }
-        .segment-icon {
-            width: 80px;
-            height: 80px;
-            background: var(--bg-cream, #F0FAF4);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin: 0 auto 20px;
-            font-size: 32px;
-            color: var(--brand-green, #75C043);
-        }
-        .segment-card h3 {
-            font-size: 22px;
-            margin-bottom: 15px;
-            color: var(--text-dark, #1E2A38);
-        }
-        .segment-card p {
-            font-size: 15px;
-            color: var(--text-gray, #5C6B7A);
-            line-height: 1.6;
-        }
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
 
-        .logistics-section {
-            background: var(--text-dark, #1E2A38);
-            color: white;
-            padding: 80px 0;
-            border-radius: 40px;
-            margin: 0 24px;
-        }
-        .logistics-inner {
-            max-width: 1280px;
-            margin: 0 auto;
-            padding: 0 24px;
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 60px;
-            align-items: center;
-        }
-        .logistics-text h2 {
-            font-size: 38px;
-            margin-bottom: 24px;
-            color: white;
-        }
-        .logistics-list {
-            list-style: none;
-            padding: 0;
-        }
-        .logistics-list li {
-            margin-bottom: 20px;
-            font-size: 17px;
-            display: flex;
-            gap: 15px;
-            align-items: flex-start;
-            color: rgba(255, 255, 255, 0.9);
-        }
-        .logistics-list i {
-            color: var(--brand-green, #75C043);
-            font-size: 20px;
-            margin-top: 3px;
-        }
+.section-title h2 {
+    font-size: 38px;
+    margin-bottom: 16px;
+    color: var(--text-dark, #1E2A38);
+}
 
-        .form-section {
-            padding: 80px 0;
-        }
-        .form-wrapper {
-            background: white;
-            border-radius: 30px;
-            padding: 50px;
-            max-width: 800px;
-            margin: 0 auto;
-            box-shadow: 0 20px 40px rgba(30, 42, 56, 0.08);
-        }
-        .form-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 20px;
-        }
-        .form-grid .full-width {
-            grid-column: span 2;
-        }
-        .form-group {
-            display: flex;
-            flex-direction: column;
-        }
-        .form-group label {
-            font-size: 14px;
-            font-weight: 600;
-            color: var(--text-dark, #1E2A38);
-            margin-bottom: 8px;
-        }
-        .form-group input, .form-group select {
-            padding: 14px 16px;
-            border: 1px solid #ddd;
-            border-radius: 12px;
-            font-family: 'Inter', sans-serif;
-            font-size: 15px;
-            outline: none;
-            transition: border-color 0.3s;
-            background: #fafafa;
-        }
-        .form-group input:focus, .form-group select:focus {
-            border-color: var(--brand-blue, #4DA1FF);
-            background: white;
-        }
-        .form-wrapper .btn {
-            width: 100%;
-            padding: 16px;
-            font-size: 16px;
-            margin-top: 20px;
-        }
+.section-title p {
+    font-size: 18px;
+    color: var(--text-gray, #5C6B7A);
+}
 
-        .contacts-section {
-            padding: 80px 0;
-            background: var(--bg-base, #F8FDFE);
-        }
-        .contacts-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 20px;
-        }
-        .contact-card {
-            background: white;
-            border-radius: 16px;
-            padding: 25px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.03);
-            display: flex;
-            flex-direction: column;
-            border-left: 4px solid var(--brand-blue, #4DA1FF);
-        }
-        .contact-card.director {
-            border-left-color: var(--brand-green, #75C043);
-            background: #F0FAF4;
-        }
-        .contact-role {
-            font-size: 13px;
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
-            color: var(--text-gray, #5C6B7A);
-            margin-bottom: 4px;
-            font-weight: 700;
-        }
-        .contact-name {
-            font-family: 'Nunito', sans-serif;
-            font-size: 20px;
-            font-weight: 800;
-            color: var(--text-dark, #1E2A38);
-            margin-bottom: 15px;
-        }
-        .contact-info {
-            font-size: 15px;
-            color: var(--text-dark, #1E2A38);
-            display: flex;
-            flex-direction: column;
-            gap: 8px;
-        }
-        .contact-info a {
-            color: inherit;
-            text-decoration: none;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            transition: color 0.2s;
-        }
-        .contact-info a:hover {
-            color: var(--brand-blue, #4DA1FF);
-        }
-        .contact-info i {
-            color: var(--brand-blue, #4DA1FF);
-            width: 16px;
-            text-align: center;
-        }
-        
-        .general-phones {
-            margin-top: 40px;
-            background: white;
-            border-radius: 16px;
-            padding: 30px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.03);
-            display: flex;
-            justify-content: space-around;
-            flex-wrap: wrap;
-            gap: 20px;
-            border: 2px dashed var(--brand-green, #75C043);
-        }
-        .general-phones p {
-            font-size: 16px;
-            font-weight: 600;
-            color: var(--text-dark, #1E2A38);
-            margin: 0;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
+.segments-section {
+    padding: 80px 0;
+}
 
-        .requisites-section {
-            padding: 60px 0 100px;
-        }
-        .requisites-box {
-            background: white;
-            border-radius: 24px;
-            padding: 40px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
-            border: 1px solid #eee;
-        }
-        .requisites-box h3 {
-            font-size: 24px;
-            margin-bottom: 25px;
-            color: var(--text-dark, #1E2A38);
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-        .requisites-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 15px 40px;
-            font-size: 15px;
-            color: var(--text-gray, #5C6B7A);
-            line-height: 1.6;
-        }
-        .requisites-grid strong {
-            color: var(--text-dark, #1E2A38);
-        }
+.segments-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-bottom: 80px;
+}
 
-        @media (max-width: 992px) {
-    .segments-grid { grid-template-columns: 1fr; }
-    .logistics-inner { grid-template-columns: 1fr; gap: 30px; }
-    .logistics-image img { height: 300px !important; }
-    .form-wrapper { padding: 30px 20px; }
-    .form-grid { grid-template-columns: 1fr; }
-    .contacts-grid { grid-template-columns: repeat(2, 1fr); }
+.segment-card {
+    background: white;
+    border-radius: 24px;
+    padding: 40px 30px;
+    box-shadow: 0 10px 30px rgba(30, 42, 56, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid rgba(77, 161, 255, 0.1);
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.segment-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(77, 161, 255, 0.15);
+}
+
+.segment-icon {
+    width: 80px;
+    height: 80px;
+    background: var(--bg-cream, #F0FAF4);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-size: 32px;
+    color: var(--brand-green, #75C043);
+}
+
+.segment-card h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: var(--text-dark, #1E2A38);
+}
+
+.segment-card p {
+    font-size: 15px;
+    color: var(--text-gray, #5C6B7A);
+    line-height: 1.6;
+}
+
+.logistics-section {
+    background: var(--text-dark, #1E2A38);
+    color: white;
+    padding: 80px 0;
+    border-radius: 40px;
+    margin: 0 24px;
+}
+
+.logistics-inner {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 24px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.logistics-text h2 {
+    font-size: 38px;
+    margin-bottom: 24px;
+    color: white;
+}
+
+.logistics-list {
+    list-style: none;
+    padding: 0;
+}
+
+.logistics-list li {
+    margin-bottom: 20px;
+    font-size: 17px;
+    display: flex;
+    gap: 15px;
+    align-items: flex-start;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.logistics-list i {
+    color: var(--brand-green, #75C043);
+    font-size: 20px;
+    margin-top: 3px;
+}
+
+.logistics-image img {
+    border-radius: 24px;
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border: 6px solid rgba(255,255,255,0.1);
+    box-sizing: border-box;
+}
+
+.form-section {
+    padding: 80px 0;
+}
+
+.form-wrapper {
+    background: white;
+    border-radius: 30px;
+    padding: 50px;
+    max-width: 800px;
+    margin: 0 auto;
+    box-shadow: 0 20px 40px rgba(30, 42, 56, 0.08);
+    box-sizing: border-box;
+    width: 100%;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.form-grid .full-width {
+    grid-column: span 2;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.form-group label {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-dark, #1E2A38);
+    margin-bottom: 8px;
+}
+
+.form-group input, .form-group select {
+    padding: 14px 16px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.3s;
+    background: #fafafa;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.form-group input:focus, .form-group select:focus {
+    border-color: var(--brand-blue, #4DA1FF);
+    background: white;
+}
+
+.form-wrapper .btn {
+    width: 100%;
+    padding: 16px;
+    font-size: 16px;
+    margin-top: 20px;
+    box-sizing: border-box;
+}
+
+.contacts-section {
+    padding: 80px 0;
+    background: var(--bg-base, #F8FDFE);
+}
+
+.contacts-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.contact-card {
+    background: white;
+    border-radius: 16px;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+    display: flex;
+    flex-direction: column;
+    border-left: 4px solid var(--brand-blue, #4DA1FF);
+    box-sizing: border-box;
+}
+
+.contact-card.director {
+    border-left-color: var(--brand-green, #75C043);
+    background: #F0FAF4;
+}
+
+.contact-role {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--text-gray, #5C6B7A);
+    margin-bottom: 4px;
+    font-weight: 700;
+}
+
+.contact-name {
+    font-family: 'Nunito', sans-serif;
+    font-size: 20px;
+    font-weight: 800;
+    color: var(--text-dark, #1E2A38);
+    margin-bottom: 15px;
+}
+
+.contact-info {
+    font-size: 15px;
+    color: var(--text-dark, #1E2A38);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    word-break: break-word;
+}
+
+.contact-info a {
+    color: inherit;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: color 0.2s;
+}
+
+.contact-info a:hover {
+    color: var(--brand-blue, #4DA1FF);
+}
+
+.contact-info i {
+    color: var(--brand-blue, #4DA1FF);
+    width: 16px;
+    text-align: center;
+}
+
+.general-phones {
+    margin-top: 40px;
+    background: white;
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+    border: 2px dashed var(--brand-green, #75C043);
+    box-sizing: border-box;
+}
+
+.general-phones p {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text-dark, #1E2A38);
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.requisites-section {
+    padding: 60px 0 100px;
+}
+
+.requisites-box {
+    background: white;
+    border-radius: 24px;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    border: 1px solid #eee;
+    box-sizing: border-box;
+}
+
+.requisites-box h3 {
+    font-size: 24px;
+    margin-bottom: 25px;
+    color: var(--text-dark, #1E2A38);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.requisites-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px 40px;
+    font-size: 15px;
+    color: var(--text-gray, #5C6B7A);
+    line-height: 1.6;
+    word-break: break-word;
+}
+
+.requisites-grid strong {
+    color: var(--text-dark, #1E2A38);
+}
+
+@media (max-width: 992px) {
+    .segments-grid { 
+        grid-template-columns: 1fr; 
+    }
+    .logistics-inner { 
+        grid-template-columns: 1fr; 
+        gap: 30px; 
+    }
+    .logistics-image img { 
+        height: 300px; 
+    }
+    .form-wrapper { 
+        padding: 30px 20px; 
+    }
+    .form-grid { 
+        grid-template-columns: 1fr; 
+    }
+    .form-grid .full-width {
+        grid-column: span 1;
+    }
+    .contacts-grid { 
+        grid-template-columns: 1fr; 
+    }
+    .requisites-grid { 
+        grid-template-columns: 1fr; 
+    }
+    .requisites-grid div[style*="grid-column: span 2"] { 
+        grid-column: span 1 !important; 
+    }
 }
 
 @media (max-width: 768px) {
-    .contacts-grid { grid-template-columns: 1fr; }
-    .requisites-grid { grid-template-columns: 1fr; }
-    .requisites-grid div[style*="grid-column: span 2"] { grid-column: span 1 !important; }
-    .general-phones { flex-direction: column; align-items: flex-start; gap: 10px; }
+    .b2b-hero { 
+        padding: 140px 0 60px; 
+    }
+    .b2b-hero h1 { 
+        font-size: 36px; 
+    }
+    .b2b-hero p { 
+        font-size: 16px; 
+    }
+    .section-title h2 { 
+        font-size: 30px; 
+    }
+    .logistics-section { 
+        margin: 0 16px; 
+        padding: 40px 0; 
+        border-radius: 24px; 
+    }
+    .logistics-text h2 { 
+        font-size: 28px; 
+    }
+    .requisites-box { 
+        padding: 25px 20px; 
+    }
+    .general-phones { 
+        flex-direction: column; 
+        align-items: flex-start; 
+        gap: 15px; 
+        padding: 20px; 
+    }
+}
+
+@media (max-width: 480px) {
+    .form-wrapper { 
+        padding: 20px 15px; 
+        border-radius: 20px; 
+    }
+    .form-group input, .form-group select { 
+        padding: 12px 14px; 
+        font-size: 14px; 
+    }
+    .contact-card { 
+        padding: 20px 15px; 
+    }
+    .contact-name { 
+        font-size: 18px; 
+    }
 }
