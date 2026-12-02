@@ -14,40 +14,6 @@
     <link rel="stylesheet" href="static/css/base.css">
     <link rel="stylesheet" href="static/css/b2b.css">
 
-    <style>
-        .toast-container {
-            position: fixed;
-            bottom: 30px;
-            right: 30px;
-            z-index: 9999;
-            display: flex;
-            flex-direction: column;
-            gap: 15px;
-        }
-        .toast {
-            background: white;
-            border-radius: 16px;
-            padding: 20px 25px;
-            box-shadow: 0 15px 40px rgba(0,0,0,0.15);
-            display: flex;
-            align-items: center;
-            gap: 15px;
-            min-width: 300px;
-            max-width: 400px;
-            transform: translateX(150%);
-            transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-            border-left: 6px solid var(--brand-green);
-            font-family: 'Inter', sans-serif;
-            color: var(--text-dark);
-        }
-        .toast.show { transform: translateX(0); }
-        .toast.error { border-left-color: #E31E24; }
-        .toast i { font-size: 24px; color: var(--brand-green); }
-        .toast.error i { color: #E31E24; }
-        .toast-content { font-weight: 500; font-size: 15px; line-height: 1.4; }
-        #otherBusinessGroup { display: none; animation: slideDown 0.3s ease forwards; }
-        @keyframes slideDown { from { opacity: 0; transform: translateY(-10px); } to { opacity: 1; transform: translateY(0); } }
-    </style>
 </head>
 <body>
 
@@ -74,6 +40,9 @@
             <div class="header-actions">
                 <a href="where-to-buy.html" class="btn btn-outline" style="border: 2px solid var(--brand-blue); background: transparent; color: var(--brand-blue);"><i class="fa-solid fa-location-dot"></i></a>
                 <a href="b2b.html" class="btn btn-primary header-btn-call"><i class="fa-solid fa-phone"></i><span class="btn-text">Оставить заявку</span></a>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Открыть меню">
+                <i class="fa-solid fa-bars"></i>
+            </button>
             </div>
         </div>
     </header>
