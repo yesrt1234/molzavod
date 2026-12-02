@@ -414,3 +414,71 @@
         font-size: 18px; 
     }
 }
+
+/* =========================================
+   СТИЛИ ДЛЯ ВСПЛЫВАЮЩИХ УВЕДОМЛЕНИЙ (TOAST)
+   ========================================= */
+.toast-container {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.toast {
+    background: white;
+    color: var(--text-dark, #1E2A38);
+    padding: 16px 24px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 15px;
+    font-weight: 500;
+    border-left: 5px solid var(--brand-green, #75C043);
+    transform: translateX(120%);
+    opacity: 0;
+    transition: transform 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55), opacity 0.4s ease;
+    max-width: 400px;
+}
+
+.toast.show {
+    transform: translateX(0);
+    opacity: 1;
+}
+
+.toast i {
+    font-size: 24px;
+    color: var(--brand-green, #75C043);
+}
+
+.toast.error {
+    border-left-color: #f44336;
+}
+
+.toast.error i {
+    color: #f44336;
+}
+
+.toast-content {
+    line-height: 1.4;
+}
+
+@media (max-width: 576px) {
+    .toast-container {
+        bottom: 20px;
+        right: 20px;
+        left: 20px;
+    }
+    .toast {
+        max-width: 100%;
+        transform: translateY(120%);
+    }
+    .toast.show {
+        transform: translateY(0);
+    }
+}
